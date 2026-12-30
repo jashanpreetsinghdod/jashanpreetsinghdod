@@ -46,7 +46,7 @@ The agent finds relevant files, edits them, and runs tests in Docker. When a tes
 
 ## Coding milestones
 
-[![LeetCode Knight at 1,872 · 600+ problems solved across platforms · CodeChef 2 stars at 1,485](./assets/scores.svg)](https://leetcode.com/u/forearmssss/)
+[![LeetCode Knight at 1,921 · 600+ problems solved across platforms · CodeChef 2 stars at 1,485](./assets/scores.svg)](https://leetcode.com/u/forearmssss/)
 
 ## Open source
 
