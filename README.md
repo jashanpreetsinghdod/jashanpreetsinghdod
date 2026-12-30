@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/forearmssss/"><img src="./assets/leetcode.svg" height="30" alt="LeetCode"></a>
-  <a href="https://github.com/elastic/kibana/pull/313264"><img src="./assets/elastic.svg" height="30" alt="Kibana PR"></a>
-  <a href="https://github.com/jashanpreetsinghdod?tab=repositories"><img src="./assets/github.svg" height="30" alt="Repositories"></a>
 </p>
 
 I'm **Jashan**, a final-year CS student at **IIIT Una**. I build backend services and AI tools. My favorite bugs are the ones that only show up when two requests arrive at the same time.
@@ -15,25 +13,25 @@ I'm **Jashan**, a final-year CS student at **IIIT Una**. I build backend service
 
 ## Featured projects
 
-### [OmniRouter](https://github.com/jashanpreetsinghdod/Multi-Agent-Router) · LLM gateway
+### OmniRouter · LLM gateway
 
 One API, multiple model providers. If a provider fails before streaming starts, the router can switch to another provider without sending a partial answer to the client.
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/failover-still.svg"><img src="./assets/failover.svg" width="100%" alt="Example request flow. Provider A fails, so OmniRouter tries provider B and succeeds."></picture>
 
-`TypeScript` `Node.js` &nbsp; [Failover logic →](https://github.com/jashanpreetsinghdod/Multi-Agent-Router/blob/main/packages/router-core/src/cascade.ts)
+`TypeScript` `Node.js`
 
-### [BookingService](https://github.com/jashanpreetsinghdod/BookingService) · Concurrency
+### BookingService · Concurrency
 
 What if two people try to book the last room? I used Redis locks to coordinate competing requests and idempotency keys to handle retries during confirmation.
 
-`TypeScript` `Redis` `Prisma` &nbsp; [Locking →](https://github.com/jashanpreetsinghdod/BookingService/blob/main/src/services/booking.service.ts)
+`TypeScript` `Redis` `Prisma`
 
-### [SWE Agent](https://github.com/jashanpreetsinghdod/swe-agent) · Code repair
+### SWE Agent · Code repair
 
 The agent finds relevant files, edits them, and runs tests in Docker. When a test fails, the debugger uses the error to guide the next edit.
 
-`Python` `LangGraph` `Docker` &nbsp; [Workflow →](https://github.com/jashanpreetsinghdod/swe-agent/blob/main/backend/graph.py)
+`Python` `LangGraph` `Docker`
 
 ## My toolkit
 
@@ -50,7 +48,7 @@ The agent finds relevant files, edits them, and runs tests in Docker. When a tes
 
 ## Open source
 
-**[Elastic · Kibana #313264](https://github.com/elastic/kibana/pull/313264)** — I proposed a way to document whole-number fields as `integer` in OpenAPI while keeping runtime validation unchanged.
+**Elastic · Kibana #313264** — I proposed a way to document whole-number fields as `integer` in OpenAPI while keeping runtime validation unchanged.
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/wave-still.svg"><img src="./assets/wave.svg" width="100%" alt=""></picture>
 
